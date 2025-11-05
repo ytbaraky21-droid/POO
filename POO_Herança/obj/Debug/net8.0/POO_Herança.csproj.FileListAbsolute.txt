@@ -1,0 +1,15 @@
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\POO_Herança\POO_Herança\bin\Debug\net8.0\POO_Herança.exe
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\POO_Herança\POO_Herança\bin\Debug\net8.0\POO_Herança.deps.json
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\POO_Herança\POO_Herança\bin\Debug\net8.0\POO_Herança.runtimeconfig.json
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\POO_Herança\POO_Herança\bin\Debug\net8.0\POO_Herança.dll
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\POO_Herança\POO_Herança\bin\Debug\net8.0\POO_Herança.pdb
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\POO_Herança\POO_Herança\obj\Debug\net8.0\POO_Herança.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\POO_Herança\POO_Herança\obj\Debug\net8.0\POO_Herança.AssemblyInfoInputs.cache
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\POO_Herança\POO_Herança\obj\Debug\net8.0\POO_Herança.AssemblyInfo.cs
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\POO_Herança\POO_Herança\obj\Debug\net8.0\POO_Herança.csproj.CoreCompileInputs.cache
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\POO_Herança\POO_Herança\obj\Debug\net8.0\POO_Herança.sourcelink.json
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\POO_Herança\POO_Herança\obj\Debug\net8.0\POO_Herança.dll
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\POO_Herança\POO_Herança\obj\Debug\net8.0\refint\POO_Herança.dll
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\POO_Herança\POO_Herança\obj\Debug\net8.0\POO_Herança.pdb
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\POO_Herança\POO_Herança\obj\Debug\net8.0\POO_Herança.genruntimeconfig.cache
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\POO_Herança\POO_Herança\obj\Debug\net8.0\ref\POO_Herança.dll

@@ -1,0 +1,15 @@
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\POO_Construtores\POO_Construtores\bin\Debug\net8.0\POO_Construtores.exe
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\POO_Construtores\POO_Construtores\bin\Debug\net8.0\POO_Construtores.deps.json
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\POO_Construtores\POO_Construtores\bin\Debug\net8.0\POO_Construtores.runtimeconfig.json
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\POO_Construtores\POO_Construtores\bin\Debug\net8.0\POO_Construtores.dll
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\POO_Construtores\POO_Construtores\bin\Debug\net8.0\POO_Construtores.pdb
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\POO_Construtores\POO_Construtores\obj\Debug\net8.0\POO_Construtores.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\POO_Construtores\POO_Construtores\obj\Debug\net8.0\POO_Construtores.AssemblyInfoInputs.cache
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\POO_Construtores\POO_Construtores\obj\Debug\net8.0\POO_Construtores.AssemblyInfo.cs
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\POO_Construtores\POO_Construtores\obj\Debug\net8.0\POO_Construtores.csproj.CoreCompileInputs.cache
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\POO_Construtores\POO_Construtores\obj\Debug\net8.0\POO_Construtores.sourcelink.json
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\POO_Construtores\POO_Construtores\obj\Debug\net8.0\POO_Construtores.dll
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\POO_Construtores\POO_Construtores\obj\Debug\net8.0\refint\POO_Construtores.dll
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\POO_Construtores\POO_Construtores\obj\Debug\net8.0\POO_Construtores.pdb
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\POO_Construtores\POO_Construtores\obj\Debug\net8.0\POO_Construtores.genruntimeconfig.cache
+C:\Users\sarad.SAKURAUHIHA2024\source\repos\POO_Construtores\POO_Construtores\obj\Debug\net8.0\ref\POO_Construtores.dll
